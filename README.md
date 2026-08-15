@@ -75,7 +75,7 @@ Professional portfolio website showcasing my skills, experience, education, and 
 <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<a href="mailto:kumargolaabhishek@gmail.com">
+<a href="mailto::kumargolaabhishek@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
