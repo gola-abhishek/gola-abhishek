@@ -1,86 +1,77 @@
-# 👋 Hi, I'm Abhishek Gola
+# 💼 Personal Portfolio Website
 
-### Computer Science Graduate | Aspiring Java Backend Developer | Open to Work
+Welcome to my personal portfolio website! This portfolio showcases my background, technical skills, work experience, education, and contact information.
 
-I'm a Computer Science graduate from Bareilly, Uttar Pradesh, currently working as an Admission Counsellor while actively transitioning into Software Development.
+## 🚀 Live Website
 
-My goal is to build a strong career in Backend Development by mastering Java, SQL, Spring Boot, Git, and building real-world projects.
-
----
-
-## 🚀 Portfolio
-
-🌐 **Portfolio Website**
-
-https://gola-abhishek.github.io/myportfolio/
+🌐 https://gola-abhishek.github.io/myportfolio/
 
 ---
 
-## 💻 Tech Stack
+## 👨‍💻 About
 
-### Languages
-- Java
-- SQL
-- JavaScript
+I'm **Abhishek Gola**, a Computer Science Graduate with professional experience as an Admission Counsellor and internship experience in Java and Android Application Development.
+
+I'm passionate about learning new technologies, solving real-world problems, and continuously improving my technical and professional skills.
+
+---
+
+## ✨ Features
+
+- Modern & Responsive Design
+- Professional Portfolio Layout
+- About Me Section
+- Work Experience
+- Education
+- Technical & Professional Skills
+- Resume Download
+- Contact Information
+- Mobile Friendly
+
+---
+
+## 🛠 Built With
+
 - HTML5
 - CSS3
-
-### Database
-- MySQL
-
-### Tools
-- Git
-- GitHub
-- VS Code
-- Android Studio
+- JavaScript
+- Font Awesome
+- Google Fonts
 
 ---
 
-## 🌱 Currently Learning
+## 📂 Project Structure
 
-- Java Backend Development
-- Spring Boot
-- REST APIs
-- Object-Oriented Programming
-- SQL
-
----
-
-## 📌 Current Goals
-
-- Build 5+ Java Backend Projects
-- Strengthen Data Structures & SQL
-- Contribute consistently on GitHub
-- Secure a Software Development role
+```
+portfolio/
+│── index.html
+│── style.css
+│── script.js
+│── photo.png
+│── favicon.png
+│── Abhishek_Gola_Resume.pdf
+└── README.md
+```
 
 ---
 
-## 📂 Featured Projects
+## 📬 Contact
 
-### 🌐 Personal Portfolio
+📧 Email: kumargolaabhishek@gmail.com
 
-A responsive portfolio website built using HTML, CSS and JavaScript.
+💼 LinkedIn: https://linkedin.com/in/golaabhishek
 
-🔗 Live Demo
-
-https://gola-abhishek.github.io/myportfolio/
+💻 GitHub: https://github.com/golaabhishek
 
 ---
 
-## 📫 Connect With Me
+## 📄 License
 
-📧 Email
-
-kumargolaabhishek@gmail.com
-
-💼 LinkedIn
-
-https://linkedin.com/in/golaabhishek
-
-💻 GitHub
-
-https://github.com/gola-abhishek
+This project is open for learning and inspiration. Please do not copy the content or personal information without permission.
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ If you like this portfolio, feel free to star the repository!
+
+
+current readme 
