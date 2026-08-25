@@ -1,77 +1,86 @@
-# 💼 Personal Portfolio Website
+# 👋 Hi, I'm Abhishek Gola
 
-Welcome to my personal portfolio website! This portfolio showcases my background, technical skills, work experience, education, and contact information.
+### Computer Science Graduate | Aspiring Java Backend Developer | Open to Work
 
-## 🚀 Live Website
+I'm a Computer Science graduate from Bareilly, Uttar Pradesh, currently working as an Admission Counsellor while actively transitioning into Software Development.
 
-🌐 https://gola-abhishek.github.io/myportfolio/
-
----
-
-## 👨‍💻 About
-
-I'm **Abhishek Gola**, a Computer Science Graduate with professional experience as an Admission Counsellor and internship experience in Java and Android Application Development.
-
-I'm passionate about learning new technologies, solving real-world problems, and continuously improving my technical and professional skills.
+My goal is to build a strong career in Backend Development by mastering Java, SQL, Spring Boot, Git, and building real-world projects.
 
 ---
 
-## ✨ Features
+## 🚀 Portfolio
 
-- Modern & Responsive Design
-- Professional Portfolio Layout
-- About Me Section
-- Work Experience
-- Education
-- Technical & Professional Skills
-- Resume Download
-- Contact Information
-- Mobile Friendly
+🌐 **Portfolio Website**
+
+https://gola-abhishek.github.io/myportfolio/
 
 ---
 
-## 🛠 Built With
+## 💻 Tech Stack
 
+### Languages
+- Java
+- SQL
+- JavaScript
 - HTML5
 - CSS3
-- JavaScript
-- Font Awesome
-- Google Fonts
+
+### Database
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Android Studio
 
 ---
 
-## 📂 Project Structure
+## 🌱 Currently Learning
 
-```
-portfolio/
-│── index.html
-│── style.css
-│── script.js
-│── photo.png
-│── favicon.png
-│── Abhishek_Gola_Resume.pdf
-└── README.md
-```
+- Java Backend Development
+- Spring Boot
+- REST APIs
+- Object-Oriented Programming
+- SQL
 
 ---
 
-## 📬 Contact
+## 📌 Current Goals
 
-📧 Email: kumargolaabhishek@gmail.com
-
-💼 LinkedIn: https://linkedin.com/in/golaabhishek
-
-💻 GitHub: https://github.com/golaabhishek
-
----
-
-## 📄 License
-
-This project is open for learning and inspiration. Please do not copy the content or personal information without permission.
+- Build 5+ Java Backend Projects
+- Strengthen Data Structures & SQL
+- Contribute consistently on GitHub
+- Secure a Software Development role
 
 ---
 
-⭐ If you like this portfolio, feel free to star the repository!
+## 📂 Featured Projects
 
+### 🌐 Personal Portfolio
 
-current readme 
+A responsive portfolio website built using HTML, CSS and JavaScript.
+
+🔗 Live Demo
+
+https://gola-abhishek.github.io/myportfolio/
+
+---
+
+## 📫 Connect With Me
+
+📧 Email
+
+kumargolaabhishek@gmail.com
+
+💼 LinkedIn
+
+https://linkedin.com/in/golaabhishek
+
+💻 GitHub
+
+https://github.com/gola-abhishek
+
+---
+
+⭐ Thanks for visiting my profile!
