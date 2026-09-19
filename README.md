@@ -2,9 +2,9 @@
 
 ### Computer Science Graduate | Aspiring Java Backend Developer | Open to Work
 
-I'm a Computer Science graduate from Bareilly, Uttar Pradesh, currently working as an Admission Counsellor while actively transitioning into Software Development.
+I'm a Computer Science graduate from Bareilly, Uttar Pradesh, with professional experience in client communication, lead management, sales, and CRM-based workflows.
 
-My goal is to build a strong career in Backend Development by mastering Java, SQL, Spring Boot, Git, and building real-world projects.
+After gaining professional experience as an Admission Counsellor, I am now focused on transitioning into the IT industry and rebuilding my technical foundation. My goal is to become a strong Java Backend Developer by developing practical skills and building real-world projects.
 
 ---
 
@@ -19,39 +19,47 @@ https://gola-abhishek.github.io/myportfolio/
 ## 💻 Tech Stack
 
 ### Languages
-- Java
-- SQL
-- JavaScript
-- HTML5
-- CSS3
+
+* Java
+* SQL
+* JavaScript
+* HTML5
+* CSS3
 
 ### Database
-- MySQL
+
+* MySQL
 
 ### Tools
-- Git
-- GitHub
-- VS Code
-- Android Studio
+
+* Git
+* GitHub
+* VS Code
+* Android Studio
 
 ---
 
 ## 🌱 Currently Learning
 
-- Java Backend Development
-- Spring Boot
-- REST APIs
-- Object-Oriented Programming
-- SQL
+* Core Java
+* Object-Oriented Programming
+* SQL & MySQL
+* Data Structures & Algorithms
+* Git & GitHub
+* Spring Boot
+* REST APIs
+* Java Backend Development
 
 ---
 
 ## 📌 Current Goals
 
-- Build 5+ Java Backend Projects
-- Strengthen Data Structures & SQL
-- Contribute consistently on GitHub
-- Secure a Software Development role
+* Build 5+ practical Java projects
+* Strengthen Java, SQL, and problem-solving skills
+* Learn Spring Boot and REST API development
+* Build and deploy backend projects
+* Maintain consistent GitHub activity
+* Transition into a Software Development / Java Backend role
 
 ---
 
@@ -59,9 +67,9 @@ https://gola-abhishek.github.io/myportfolio/
 
 ### 🌐 Personal Portfolio
 
-A responsive portfolio website built using HTML, CSS and JavaScript.
+A responsive personal portfolio website built using HTML, CSS, and JavaScript.
 
-🔗 Live Demo
+🔗 **Live Demo**
 
 https://gola-abhishek.github.io/myportfolio/
 
@@ -69,17 +77,30 @@ https://gola-abhishek.github.io/myportfolio/
 
 ## 📫 Connect With Me
 
-📧 Email
+📧 **Email**
 
-kumargolaabhishek@gmail.com
+[kumargolaabhishek@gmail.com](mailto:kumargolaabhishek@gmail.com)
 
-💼 LinkedIn
+💼 **LinkedIn**
 
 https://linkedin.com/in/golaabhishek
 
-💻 GitHub
+💻 **GitHub**
 
 https://github.com/gola-abhishek
+
+---
+
+## 🎯 Career Direction
+
+I'm currently looking for entry-level opportunities in:
+
+* Java Backend Development
+* Software Development
+* Technical Support
+* Entry-Level IT Roles
+
+I'm interested in opportunities where I can apply my existing professional experience, strengthen my technical skills, and grow as a software developer.
 
 ---
 
